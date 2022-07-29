@@ -1,2 +1,0 @@
-# Fabula - A Storytelling Manager
-
