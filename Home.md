@@ -1,3 +1,6 @@
-Welcome to the fabula-unity wiki!
+Welcome to Fabula wiki!
 
-Here you can understand better how the library works to let you tell a story easily!
+***
+
+Here is possible to understand better how Fabula works also how to use at your project!
+
